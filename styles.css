@@ -1,0 +1,31 @@
+#wrapper{
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+}
+
+header{
+    background-color: blue;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: lightblue;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 20%;
+    font-size: 70%;
+    float: right;
+}
+
+footer{
+    background-color: blue;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    clear: both;
+}
